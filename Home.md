@@ -12,6 +12,9 @@ public:
     Virtual PrintDetails()=0;
 };
 
+class Patient:public User{
+};
+
 class Prescription{
 public:
     int presId;
@@ -52,4 +55,3 @@ public:
         }
     }
 };
-
